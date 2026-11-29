@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VELAURA DESSERT | DESSERT</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f5e9dc;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background-color: #f5e9dc;
+            color:#8b5360;
+            text-align: center;
+            padding: 25px;
+        }
+
+        nav {
+            background-color: #b66b7b;
+            padding: 10px;
+            text-align: center;
+        }
+
+        nav a {
+            color: #8b5360;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+
+        nav a {
+    color: #65483e;
+    text-decoration: none;
+    margin: 0 20px;
+    font-weight: bold;
+    position: relative;
+    padding: 5px;
+    transition: all 0.3s ease;
+}
+
+/* efek garis bawah (professional look) */
+nav a::after {
+    content: "";
+    position: absolute;
+    width: 0;
+    height: 3px;
+    left: 0;
+    bottom: -5px;
+    background-color: #ffffff;
+    transition: width 0.3s ease;
+}
+
+/* efek hover */
+nav a:hover {
+    color: #ffffff;
+}
+
+/* animasi garis muncul */
+nav a:hover::after {
+    width: 100%;
+}
+
+        section {
+            background-color: #ffffff;
+            margin: 20px;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 0 8px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            color: #65483e;
+        }
+
+        ul {
+            list-style-type: square;
+        }
+
+        ol {
+            list-style-type: decimal;
+        }
+
+        footer {
+            background-color: #65483e;
+            color: #ffffff;
+            text-align: center;
+            padding: 15px;
+            margin-top: 20px;
+        }
+
+        .btn-link {
+            display: inline-block;
+            background-color: #65483e;
+            color: #ffffff;
+            padding: 10px 15px;
+            text-decoration: none;
+            border-radius: 5px;
+            margin-top: 10px;
+        }
+
+        .btn-link:hover {
+            background-color: #65483e;
+        }
+
+/* OUR MENU */
+#Our\ Menu {
+    padding: 60px 8%;
+    text-align: center;
+    background-color: #ffffff;
+}
+
+#Our\ Menu h2 {
+    color: #65483e;
+    font-size: 32px;
+    margin-bottom: 35px;
+}
+
+.product-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+.product-card {
+    background: #eebaba;
+    border-radius: 15px;
+    padding: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+.product-card:hover {
+    transform: translateY(-8px);
+}
+
+.product-card img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.product-card h3 {
+    color: #8b5360;
+    margin: 15px 0 8px;
+}
+
+.product-card p {
+    color: #777;
+    font-size: 13px;
+}
+
+.product-card h4 {
+    color: #b66b7b;
+    font-size: 18px;
+}
+
+.product-card button {
+    background-color: #65483e;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+.product-card button:hover {
+    background-color: #8b5360;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .product-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>VELAURA DESSERT</h1>
+        <p>Where Every Bite Feels Like Love</p>
+    </header>
+
+    <nav>
+        <a href="#about us">About Us</a>
+        <a href="#menu">Our Menu</a>
+        <a href="#referensi">Referensi</a>
+    </nav>
+
+    <section id="about us">
+        <h2>Abaout us</h2>
+        <p>
+            Indulge in Every Sweet Moment.
+            Discover a little hapinnes in every bite. crafted with love, made with premium integredients,
+            and served to make you day sweet.
+        </p>
+    </section>
+
+        <section id="Our Menu">
+        <h2>Our Menu</h2>
+
+    <div class="product-container">
+
+        <div class="product-card">
+            <img src="download (18).jpg" alt="Fudgy Brownies">
+            <h3>Fudgy Brownies</h3>
+            <p>Rich, fudgy and delicious chocolate brownies.</p>
+            <h4>Rp25.000</h4>
+            <button>Add to Cart</button>
+        </div>
+
+        <div class="product-card">
+            <img src="download (16).jpg" alt="Pelite Tart Collection">
+            <h3>Pelite Tart Collection</h3>
+            <p>An ellegant selection of mini tarts with a buttery, crispy crust and delightful toopings.</p>
+            <h4>Rp35.000</h4>
+            <button>Add to Cart</button>
+        </div>
+
+        <div class="product-card">
+            <img src="download (14).jpg" alt="Creamy Cloud Croissant">
+            <h3>Creamy Cloud Croissant</h3>
+            <p>A golden, flaky croissant filled with smooth, fully cream and sweet banana slice.</p>
+            <h4>Rp25.000</h4>
+            <button>Add to Cart</button>
+        </div>
+
+        <div class="product-card">
+            <img src="download (15).jpg" alt="Mille Crepe Cake">
+            <h3>Milli Crepe Cake</h3>
+            <p>Soft crepe layers filled with rich, silky cream for a deligful sweet experience.</p>
+            <h4>Rp35.000</h4>
+            <button>Add to Cart</button>
+        </div>
+
+    </div>
+</section>
+
+    <section id="referensi">
+        <h2>Referensi Link</h2>
+        <p>
+            Berikut adalah link <b>tugas-tugas</b>:
+        </p>
+
+        <p>
+            <a href="Nia Angggraini (112252720)_Tugas M3.pdf" target="_blank">Kunjungi Tugas M2</a>
+        </p>
+
+        <p>
+            <a href="Nia Anggraini(11225272)_Tugas M4.pdf" target="_blank">Kunjungi Tugas M4</a>
+        </p>
+
+        <a href="Nia Anggraini (11225272)_Tugas M7.pdf" target="_blank" class="btn-link">Kunjungi Tugas M7</a>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Website Pengantar Teknologi SIM 1</p>
+    </footer>
+
+</body>
+</html>
